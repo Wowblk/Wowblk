@@ -1,4 +1,9 @@
-[![Zhensheng Xian · 冼震声. Two robots take turns crossing a junction. Open the interactive robot lab.](https://raw.githubusercontent.com/Wowblk/Wowblk/main/assets/robot-lab.svg)](https://wowblk.github.io/#demo)
+<a href="https://wowblk.github.io/#demo">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Wowblk/Wowblk/main/assets/desk-still.webp">
+    <img src="https://raw.githubusercontent.com/Wowblk/Wowblk/main/assets/desk.webp" alt="Zhensheng Xian · 冼震声. Two robots take turns crossing a junction. Open the interactive robot lab." width="1080">
+  </picture>
+</a>
 
 <p align="center">
   <a href="https://wowblk.github.io/">Home</a> ·
