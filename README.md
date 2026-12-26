@@ -21,4 +21,8 @@ I study how robots can move safely together with as little communication as poss
 - 📝 **[KnowFlow](https://github.com/Wowblk/KnowFlow)** · Find, organize, and draft community posts with a TitanX agent.
 - 🎬 **[video-bilingual-notes](https://github.com/Wowblk/video-bilingual-notes)** · Turn videos into bilingual notes with timestamps and screenshots using Codex.
 
+## GitHub Activity
+
+![GitHub Contribution Graph](https://gitlyy.vercel.app/api/contribution?username=Wowblk&hide_border=true)
+
 [Homepage](https://wowblk.github.io/academic.html) · [中文主页](https://wowblk.github.io/academic.html?lang=zh) · [Notes](https://wowblk.github.io/#notes)
