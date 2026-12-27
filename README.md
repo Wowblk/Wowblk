@@ -20,12 +20,6 @@ I'm building **WHISPER** to help robots plan safe paths together even when messa
 - 📝 **[KnowFlow](https://github.com/Wowblk/KnowFlow)** · Find, organize, and draft community posts with a TitanX agent.
 - 🎬 **[video-bilingual-notes](https://github.com/Wowblk/video-bilingual-notes)** · Turn videos into bilingual notes with timestamps and screenshots using Codex.
 
-## Selected Papers
-
-- **[Eidolon](https://doi.org/10.1145/3808109)** · FSE 2026 · Testing fully homomorphic encryption libraries
-- **[DRVFuzz](https://www.usenix.org/conference/usenixsecurity26/presentation/yu-zehong)** · USENIX Security 2026 · Testing RISC-V processors
-- **[PracMHBench](https://doi.org/10.1109/DAC63849.2025.11132995)** · DAC 2025 · Federated learning on edge devices
-
 ## GitHub Activity
 
 ![GitHub Contribution Graph](https://gitlyy.vercel.app/api/contribution?username=Wowblk&hide_border=true)
